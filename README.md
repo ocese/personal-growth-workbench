@@ -41,3 +41,10 @@ shell. Private API responses and photos are not cached for offline use.
 
 See SECURITY.md and .env.example. The project is distributed under the MIT license;
 third-party dependencies and included helper notices retain their own licenses.
+
+
+## Source archive
+
+The complete reviewed source export is available as [`personal-growth-workbench-source.zip`](./personal-growth-workbench-source.zip). It contains 181 archived entries and excludes personal records, photos, databases, secrets, runtime state, and Site-specific identifiers.
+
+SHA-256: `9b08e0a43a2267f7d9f887e818129dd646a249ca22fa40cae79cdcf4d3ef264c`
